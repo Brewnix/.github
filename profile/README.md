@@ -1,6 +1,9 @@
-# Brewnix Organization
+# Brewnix
 
-Welcome to the Brewnix! We're building a comprehensive, open-source infrastructure management platform for private networks and SME deployments.
+Brewnix is an open-source set of tools for setting up and managing storage, firewalls, and container clusters on your own servers, whether for a home network or a small business.
+
+- Visit [brewnix.com](https://brewnix.com) to learn about Brewnix.
+- Explore [Brewnix open source](https://brewnix.com/open-source) for an introduction to each public project.
 
 ## 🌟 What is Brewnix?
 
@@ -62,7 +65,7 @@ We welcome contributions from the community! Here's how you can help:
 ### For Developers
 
 - 🍴 Fork and contribute code
-- 🧪 Write tests and documentation
+- 🧪 Improve automated checks and documentation
 - 🎨 Design UI/UX improvements
 - 🔧 Maintain and improve CI/CD pipelines
 
@@ -112,3 +115,9 @@ All Brewnix projects are licensed under the MIT License - see individual reposit
 ---
 
 *"Infrastructure management should be accessible to everyone, not just enterprises with deep pockets."*
+
+## Related sites
+
+- [Fyber Labs](https://fyberlabs.com)
+- [Hypermesh](https://hyperme.sh)
+- [s3r.ch](https://s3r.ch)
